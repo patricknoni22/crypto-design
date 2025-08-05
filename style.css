@@ -1,0 +1,399 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Poppins", sans-serif;
+     font-weight: 500;
+     font-style: normal;
+}
+
+/* menu start */
+header{
+    --color1:#fff;
+    --color2:#3D006A;
+}
+
+.nav-bar{
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    list-style: none;
+    position: relative;
+    padding: 12px 20px;
+}
+.menu {
+    display: flex;
+    justify-content: space-evenly;
+}
+.menu li{padding-left: 30px;}
+.menu li a{ 
+    display: inline-block;
+    text-decoration: none;
+    color: var(--color1);
+    text-align: center;
+    transition: 0.15s ease-in-out;
+    position: relative;
+    text-transform: capitalize;
+    padding: 5px;
+
+}
+.menu li a::after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background-color: var(--color1);
+    transition:0.15s ease-in-out
+}
+.menu li a:hover::after{
+    width: 100%;
+}
+
+.open-menu, .close-menu{
+position: absolute;
+color:var(-color1);
+cursor: pointer;
+font-size: 1.5rem;
+display: none;
+}
+.open-menu{
+    top: 50%;
+    right: 20px;
+    transform:translateY(-50%);
+}
+.close-menu{
+    top: 50%;
+    right: 20px;
+}
+#check{display: none;}
+.menu li a:hover{
+    color: #3D006A;
+    background-color:#fff;
+}
+
+/* menu end  */
+
+
+/* header */
+header{
+    width: 100%;
+  background-color: #3D006A;
+}
+.trade-2{
+    display: none;
+}
+.trade-1{
+color: #fff;
+border: 1px solid #f00;
+border-radius: 12px;
+padding: 10px;
+background-color: #3D006A;
+}
+.trade-1:hover{
+background-color: #fff;
+color: #000;
+}
+
+/* section 2 */
+.sec2-1{
+    display: none;
+}
+
+.sec2{
+    background-image: url(./images/bg.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-color: #3D006A;
+    width: 100%;
+    /* display: flex;
+    flex-direction: column; */
+    height: 110vh;
+}
+.sec2-fl{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    margin-bottom: 20em;
+    color: #fff;
+    padding-top: 1rem;
+}
+.sec2txt{
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 10px;
+    column-gap: 30px;
+    gap: 6px;
+   
+}
+
+.sec2-a{
+    background-color: rgb(219, 28, 28);
+    margin: 20px;
+    padding: 10px;
+    color: #fff;
+    border: 0;
+    border-radius: 12px;
+    text-decoration: none;
+}
+
+.all-table table,tr{
+
+    border-top: 1px solid #fff;
+    border-collapse: collapse;
+    text-align: center;
+    width: 90%;
+    margin:2px 12px;
+   color: #fff;
+
+
+}
+.all-table td{
+    padding: 15px;
+    margin: 5px;
+    text-align: center;
+  
+}
+.all-table th{
+    padding: 10px;
+    margin: 10px;
+}
+
+.desktop{
+    display: block;
+    margin: 4% auto;
+  background-color: #3D006A; 
+    width: 100%;
+   margin-bottom:9rem;
+   height: 100vh;
+
+}
+.vol-flex{
+    display: flex;
+    flex-direction: column;
+}
+.vol-flex b{
+margin-left: 40px;
+color: gray;
+}
+.gray{
+    color: gray;
+    margin-left: 9px;
+}
+.desk-table h3{
+    text-align: center;
+    color: #fff;
+    padding-top: 10px;
+}
+.red{
+    color: #ff0000;
+}
+.green{
+    color: #0f0;
+}
+
+/* section 3 */
+.sec3{
+    background-color: #fff;
+    margin: 2rem auto;
+    margin-top:50% ;
+    height:50vh;
+}
+.sec3 h3{
+    color: #000;
+    text-align: center;
+    margin: 2rem;
+}
+.sec3 p,h4{
+color: #000;
+}
+.sec3-1{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 10px;
+    text-align: center;
+
+}
+
+/* section 4 */
+.sec4{
+    display: flex;
+    flex-direction:row;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #3D006A;
+    padding: 2.5rem;
+    height: 60vh;
+    
+}
+.sec4-par img,p,h3{
+    padding: 10px;
+    color: #fff;
+}
+.sec4txt{
+    padding: 20px;
+    margin: 10px;
+}
+.appstore{
+    display: none;
+}
+/* section 5 */
+
+.sec5{
+    display:grid;
+    align-self: center;
+    justify-self: center;
+    margin: 3rem auto;
+}
+.sec5 h2{
+    text-align: center;
+    margin: 20px auto;
+    color: #000;
+}
+.sec5-3divs{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-bottom: 1rem;
+    margin: 0 20px;
+   
+}
+.sec5-3divs p,h3{
+    color: #000;
+  
+}
+
+
+.sec5-3divs div{
+    width: 90%;
+    max-width: 450px;
+   max-height: 500px;
+    /* border: 0.1px solid #000; */
+     box-shadow:2px 2px 3px  #8a8787;
+}
+.sec5-one img{
+    width: 100%;
+}
+.sec5-two{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+/* section 6 */
+.sec6{
+    background-color: #08012e;
+    height: 50vh;
+    width: 100%;
+}
+.sec6-1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 3rem;
+    color: #fff;
+}
+.in {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 3% auto;
+    border: 3px solid #fff;
+    padding: 5px;
+    border-radius: 25px;
+}
+
+.in input,button {
+    margin: o 12px;
+}
+
+.in input {
+    padding: 8px;
+    background-color: #08012e;
+    border: 0;
+}
+
+.in button {
+    background-color: rgb(187, 73, 73);
+    color: #fff;
+    padding: 10px;
+    border: 0;
+    border-radius: 10px;
+
+}
+
+/* footer */
+
+footer {
+
+    margin-top: -1px;
+    color: #fff;
+    background-color: #3D006A;
+    height: 60vh;
+
+}
+
+.foot {
+    /* background-color: rgba(56, 13, 95, 0.863); */
+    color: #fff;
+
+}
+
+.links {
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    align-self: center;
+    justify-self: center;
+    gap:8rem;
+    padding-top:3rem;
+    text-align: center;
+
+}
+
+.link-1 li {
+    list-style-type: none;
+    padding: 7px;
+    text-align: center;
+
+}
+
+.link-1 h4 {
+    margin: 10px;
+    padding: 5px;
+    font-size: large;
+}
+
+.link-1 li:hover {
+    background-color: #fff;
+    color: #650583;
+}
+
+.icons {
+    display: flex;
+    justify-content: space-between;
+    margin: 2.2rem 3rem;
+    width: 89%;
+    border-top: 1px solid #fff;
+
+}
+
+.icons span {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+
