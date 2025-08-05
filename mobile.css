@@ -55,7 +55,7 @@
     top: 30px;
     right: 50px;
     transform: translateY(-50%);
-    color: #111;
+    color: #ffffff;
 }
 
 #check:checked~.menu {
